@@ -27,3 +27,7 @@ The following steps can be applied to each font (.ttf) file:
 7. Copy the following generation options, and name your font the same name as the original file:
 ![Generating the Font](https://i.imgur.com/XMdAQgD.png "Generation options.") 
 8. Repeat for the other fonts.
+
+# Comparison Screenshots
+
+[![Font Size Comparison](https://thumbs.gfycat.com/FrightenedMiserlyAmericanshorthair-size_restricted.gif)](https://gfycat.com/FrightenedMiserlyAmericanshorthair)
