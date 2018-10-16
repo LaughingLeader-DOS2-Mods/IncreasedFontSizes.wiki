@@ -8,7 +8,7 @@
 	* `QuadraatOffcPro-Bold.ttf`
 	* `QuadraatOffcPro-Italic.ttf`
 	* `wts11.ttf`
-5. Create the following pathway (by creating the missing folders) in the DOS2 Data directory: `Data\Public\Game\GUI\fonts`
+5. Create the following pathway (by creating the missing folders) in the DOS2 DE Data directory: `Divinity Original Sin 2\DefEd\Data\Public\Game\GUI\fonts`
 6. Paste the font files you copied in step 4 into this new `fonts` directory.
 
 ## Result:  
